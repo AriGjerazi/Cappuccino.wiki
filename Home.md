@@ -1,1 +1,6 @@
 Welcome to the Cappuccino wiki!
+
+# WEEK 1
+
+* Discussion pertaining to the general theme of the project
+* Discussion of details at a high level, deciding what type of application the project will be and so on. 
