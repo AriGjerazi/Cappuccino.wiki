@@ -4,3 +4,4 @@ Welcome to the Cappuccino wiki!
 
 * Discussion pertaining to the general theme of the project
 * Discussion of details at a high level, deciding what type of application the project will be and so on. 
+* Researching technologies, and requirements specifications. 
