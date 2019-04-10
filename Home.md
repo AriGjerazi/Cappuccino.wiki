@@ -1,17 +1,5 @@
 Welcome to the Cappuccino wiki!
 
-# WEEK 6
-
-* A relatively low-activity week, seeing that midterms are approaching
-* Most members were left to continue research and any work on their own.
-
-# WEEK 5
-
-* Research of the diagrams was fruitful, as Baftjar Tabaku and Ari Gjerazi can work on them already
-* Further still, the mini group will be joined by Enis Berberi, who will work closely with the two members
-* Enis Berberi will also coordinate with the other sub-team of Erli Reci, Abjura Llazari and Besjon Berisha, who have been tasked to research various technologies and begun putting them to work
-* This will lead to their decisions improving and the specifics within the chosen frameworks to be more clearly outline.
-
 # WEEK 4
 
 * Requirements Specification Document begun completion. 
