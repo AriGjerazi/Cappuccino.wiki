@@ -1,1 +1,2 @@
 <h1>WEEK 1</h1>
+<p>The team and I discussed about the topic of the software we were going to build and then we agreed upon the type of software we were intending to build. Further conversations regarding the general software structure and model to be concluded with a prototype schema of a database for our project. Further problem analysis and implementation details left to be discussed in the upcoming weeks.</p>
