@@ -1,5 +1,5 @@
 <h1>WEEK 4</h1>
-<ol><li>This week's goal was to complete the requirements document, I mostly worked on the non-functional requirements along with other team members. </li>
+<ol> <li>This week's goal was to complete the requirements document, I mostly worked on the non-functional requirements along with other team members. </li>
 <li>My work prioritized the manager and admin profile regarding access levels, attributes, methods.</li>
 <li>I also helped the team leader, giving ideas regarding some system-based, high level access functional requirements. 
 <h1>WEEK 3</h1>
