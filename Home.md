@@ -9,6 +9,7 @@ Welcome to the Cappuccino wiki!
 * Besjon Berisha worked on domain requirements
 * Baftjar Tabaku worked on Scenarios
 * Further still, Ari Gjerazi coordinated and put together the individual portions, formatting them to fit in a single, cohesive body. 
+* Research continues. Erli Reci assigned to it. 
 
 # WEEK 3
 
@@ -16,6 +17,7 @@ Welcome to the Cappuccino wiki!
 * Each member begun to study which of the requirements they found easiest to do. (Participation: whole team)
 * Some minor work begun on the document itself, mainly formatting it. (Participation: Ari Gjerazi)
 * Some members researched various diagrams in advance. (Participation: Ari Gjerazi, Baftjar Tabaku)
+* Research is still in progress (Erli Reci)
 
 # WEEK 2
 
