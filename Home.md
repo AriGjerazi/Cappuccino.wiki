@@ -1,5 +1,25 @@
 Welcome to the Cappuccino wiki!
 
+# WEEK 7
+
+* Creation of diagrams being handled
+* Erli Reci, Abjura Llazari, Besjon Berisha now working together on coordinating implementation details with the requirements document
+* Ari Gjerazi, Baftjar Tabaku, Enis Berberi now working to create and define the diagrammatic representation of the business scenarios. 
+
+# WEEK 6 (Note: Chronologically, Week 7, however no work was done during the midterms week)
+
+* Redistribution of work was conducted
+* Abjura Llazari tasked with interface design
+* Besjon Berisha tasked with coordination of three work units
+* Ari Gjerazi tasked with rearranging the requirements document.
+* Baftjar Tabaku and Enis Berberi tasked with researching diagrams.
+* Erli Reci tasked with constructing the database. 
+
+# WEEK 5
+
+* This was a low intensity week due to preparations for midterm being in place.
+* Research and enhancement of already existing functions of group members.
+
 # WEEK 4
 
 * Requirements Specification Document begun completion. 
