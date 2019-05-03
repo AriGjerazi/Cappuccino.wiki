@@ -6,7 +6,9 @@ Welcome to the Cappuccino wiki!
 * Erli Reci, Abjura Llazari, Besjon Berisha now working together on coordinating implementation details with the requirements document
 * Ari Gjerazi, Baftjar Tabaku, Enis Berberi now working to create and define the diagrammatic representation of the business scenarios. 
 
-# WEEK 6 (Note: Chronologically, Week 7, however no work was done during the midterms week)
+# WEEK 6 
+
+(Note: Chronologically, Week 7, however no work was done during the midterms week)
 
 * Redistribution of work was conducted
 * Abjura Llazari tasked with interface design
