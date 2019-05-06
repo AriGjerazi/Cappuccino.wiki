@@ -1,6 +1,20 @@
+# WEEK 7
+
+ - Working on coordinating implementation details with Abjura Llazari and Besjon Berisha
+ - Doing some repairs in the database
+
+# WEEK 6
+
+ - Created the database in MySQL
+ - Integrating the database in the project through models that Laravel offers
+
+# WEEK 5
+
+ - Due to midterms i didn't have a lot of progress just getting a little more familiar with Laravel
+
 # WEEK 4
 
- - Working no the non functional requirements
+ - Working on the non functional requirements
  - Studying database integration, models and migration in Laravel
  - Studied Controllers in Laravel
 
