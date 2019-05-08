@@ -37,6 +37,7 @@ Taking in the consideration that this weeks is a mid-term exam preparation I am 
 <li>
 Me and Enis Berberi will do the task that was attached to us with researching diagrams
 </li>
+
 <h1>WEEK 7</h1>
 
 <li>
