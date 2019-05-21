@@ -1,5 +1,21 @@
 Welcome to the Cappuccino wiki!
 
+# WEEK 9
+
+* Erli Reci, Enis Berberi and Ari Gjerazi working on code
+* Baftjar Tabaku handled: Component diagrams
+* Abjura Llazari handled: Object diagrams
+* Besjon Berisha handled: Deployment diagrams
+
+# WEEK 8
+
+* Erli Reci handled: Class, ERD and Collaboration diagrams
+* Enis Berberi handled: additional coding relating to the database
+* Abjura Llazari handled: interface design (sketch)
+* Besjon Berisha handled: Requirements Engineering document rearrangement
+* Ari Gjerazi handled: DFD, Use Cases, Sequence Diagrams
+* Baftjar Tabaku handled: State and Activity Diagrams
+
 # WEEK 7
 
 * Creation of diagrams being handled
