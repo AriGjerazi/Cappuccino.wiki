@@ -1,5 +1,12 @@
 Welcome to the Cappuccino wiki!
 
+# WEEK 10
+
+* This week mostly contained coding work.
+* Erli Reci, Enis Berberi working on CRUD implementation
+* Abjura Llazari, Besjon Berisha working on interface design (Bootstrap)
+* Baftjar Tabaku, Ari Gjerazi working on implementing various classes. 
+
 # WEEK 9
 
 * Erli Reci, Enis Berberi and Ari Gjerazi working on code
