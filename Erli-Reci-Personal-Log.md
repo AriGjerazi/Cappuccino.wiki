@@ -1,3 +1,16 @@
+# WEEK 10
+
+ - Working on CRUD implementation with Enis Berberi 
+
+# WEEK 9
+
+ - Working on code with Enis Berberi and Ari Gjerazi
+
+# WEEK 8
+
+ - Working on Class, ERD and Collaboration diagrams
+ - Working on code
+
 # WEEK 7
 
  - Working on coordinating implementation details with Abjura Llazari and Besjon Berisha
