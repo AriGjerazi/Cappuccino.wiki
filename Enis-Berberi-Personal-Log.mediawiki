@@ -1,3 +1,25 @@
+<h1>WEEK 10</h1>
+<ul><li>Continuation of software coding and implementation work were done this week.</li>
+<li>My work prioritized working on CRUD along with other team coders.</li>
+<li>Further discussions were conducted emphasizing implementation details and ideas</ul>
+<h1>WEEK 9</h1>
+<ul><li>After most of the work regarding documentation was finalized, I started working on code and coding ideas for the project .</li>
+<li>Since the database has been implemented, other coding aspects of the project are yet to be implemented.</li>
+</ul>
+<h1>WEEK 8</h1>
+<ul><li>During this week I finalized handling of diagrams in synchronization with other team members.</li>
+<li>I also helped the team performing some additional coding regarding the database.</li>
+<li>Further discussions were made by some team members and I emphasizing system security. </ul>
+<h1>WEEK 7</h1>
+<ul><li>This week I worked with diagrams mostly and some specific scenarios with the help of another team member, coordinated by the team leader. </li>
+<li>My work prioritized specific system-based diagrams and supplier diagrams. </li>
+<li>I also conducted some research on my own regarding coding of the software.</ul>
+<h1>WEEK 6</h1>
+<ul><li>The week following midterms, excluding midterm week.</li>
+<li>I was assigned with diagram research along with another team member.</li>
+<h1>WEEK 5</h1>
+<ul><li>This week we finalized the requirements document with other group members.</li>
+<li>Not alot of work was done due to prep. for midterm exams.</li>
 <h1>WEEK 4</h1>
 <ul><li>This week's goal was to complete the requirements document, I mostly worked on the non-functional requirements along with other team members.</li>
 <li>My work prioritized the manager and admin profile regarding access levels, attributes, methods.</li>
