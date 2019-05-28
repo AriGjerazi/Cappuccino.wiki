@@ -11,7 +11,7 @@
 <li>I also helped the team performing some additional coding regarding the database.</li>
 <li>Further discussions were made by some team members and I emphasizing system security. </ul>
 <h1>WEEK 7</h1>
-<ul><li>This week I worked with diagrams mostly and some specific scenarios with the help of another team member, coordinated by the team leader. </li>
+<ul><li>This week I worked on diagrams mostly and some specific scenarios with the help of another team member, coordinated by the team leader. </li>
 <li>My work prioritized specific system-based diagrams and supplier diagrams. </li>
 <li>I also conducted some research on my own regarding coding of the software.</ul>
 <h1>WEEK 6</h1>
