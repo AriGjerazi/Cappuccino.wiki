@@ -1,3 +1,9 @@
+<h1>WEEK 8</h1>
+
+<li>
+In this week to me was given the task of handling with State and Activity Diagrams.
+
+</li>
 
 <h1>WEEK 7</h1>
 
