@@ -1,7 +1,7 @@
 <h1>WEEK 10</h1>
 
 <li>
-Me and Ari Gjerazi are been working on implementing various classes.
+Me and Ari Gjerazi are been working on implementing various classes, according to the programming part.
 </li>
 
 
