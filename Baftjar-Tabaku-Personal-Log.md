@@ -1,3 +1,17 @@
+<h1>WEEK 10</h1>
+
+<li>
+Me and Ari Gjerazi are been working on implementing various classes.
+</li>
+
+
+<h1>WEEK 9</h1>
+
+<li>
+I handled Component diagrams
+</li>
+
+
 <h1>WEEK 8</h1>
 
 <li>
