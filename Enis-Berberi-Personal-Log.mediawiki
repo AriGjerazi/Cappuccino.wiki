@@ -1,3 +1,11 @@
+<h1>WEEK 12</h1>
+<ul><li>Final week for finishing and delivering software project.</li>
+<li>My work emphasized shop worker back-end, register or shop worker UI design. </li>
+<li>Furthermore, discussions and annotations took place between all team members regarding completion of project in the specified deadline.</ul>
+<h1>WEEK 11</h1>
+<ul><li>Final deadline for project completion approaching.</li>
+<li>My work prioritized several new system scenarios and diagrams concerning system security and maintenance</li>
+<li>The team and I also faced some issues regarding merging and integration of the code.</ul>
 <h1>WEEK 10</h1>
 <ul><li>Continuation of software coding and implementation work were done this week.</li>
 <li>My work prioritized working on CRUD along with other team coders.</li>
