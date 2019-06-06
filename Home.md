@@ -1,5 +1,19 @@
 Welcome to the Cappuccino wiki!
 
+# WEEK 12
+
+* Final week
+* Back End coding and preparations.
+* All team members working on back end coding.
+
+# WEEK 11
+
+* Final preparations approaching.
+* Coding week, Front End design.
+* Abjura Llazari designing  overall view.
+* Enis Berberi contributed with a number of extra scenarios and their diagrams concerning security.
+* Erli Reci, Baftjar Tabaku, Besjon Berisha, Ari Gjerazi worked on building the project front end.
+
 # WEEK 10
 
 * This week mostly contained coding work.
