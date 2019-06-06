@@ -5,6 +5,10 @@ Welcome to the Cappuccino wiki!
 * Final week
 * Back End coding and preparations.
 * All team members working on back end coding.
+* Erli Reci working on Administrator back end
+* Baftjar Tabaku and Enis Berberi working on shop worker back end
+* Ari Gjerazi working on Economist back end
+* Besjon Berisha and Abjura Llazari working on shop manager back end. 
 
 # WEEK 11
 
