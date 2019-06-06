@@ -1,3 +1,15 @@
+<h1>WEEK 12</h1>
+
+<li>
+Me and Enis Berberi are working on shop worker back end.
+</li>
+
+<h1>WEEK 11</h1>
+
+<li>
+Me with Erli Reci, Besjon Berisha and Ari Gjerazi are being working on building the project front end.
+</li>
+
 <h1>WEEK 10</h1>
 
 <li>
