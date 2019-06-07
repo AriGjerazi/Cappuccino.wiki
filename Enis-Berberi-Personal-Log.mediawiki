@@ -8,7 +8,7 @@
 <li>The team and I also faced some issues regarding merging and integration of the code.</ul>
 <h1>WEEK 10</h1>
 <ul><li>Continuation of software coding and implementation work were done this week.</li>
-<li>My work prioritized working on CRUD along with other team coders.</li>
+<li>My work prioritized working on back-end along with other team coders.</li>
 <li>Further discussions were conducted emphasizing implementation details and ideas</ul>
 <h1>WEEK 9</h1>
 <ul><li>After most of the work regarding documentation was finalized, I started working on code and coding ideas for the project .</li>
