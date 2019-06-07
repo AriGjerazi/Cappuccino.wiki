@@ -1,6 +1,16 @@
+# WEEK 12
+
+ - Finishing the ADMIN panel
+ - Repairing some bug on the other systems
+
+# WEEK 11
+
+ - Working on Front End, adding security and trying different styles
+ - Starting the assembling the different components for the Admin
+
 # WEEK 10
 
- - Working on CRUD implementation with Enis Berberi 
+ - Working on the main CRUD implementation and migrating the user table with the laravel model
 
 # WEEK 9
 
